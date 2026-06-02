@@ -1,0 +1,31 @@
+
+<!-- Add inside HERO section -->
+<div class="hero-profile">
+  <img src="1668340461367.jpg" alt="Abhay Sharma" class="profile-photo">
+</div>
+
+<div class="hero-btns">
+  <a href="Abhay_Design Engineer.pdf" download class="btn-primary"><span>Download Resume</span></a>
+  <label for="resumeUpload" class="btn-secondary">Upload Resume</label>
+  <input type="file" id="resumeUpload" accept=".pdf,.doc,.docx" hidden>
+</div>
+
+<style>
+.profile-photo{
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border-radius:50%;
+  border:3px solid var(--accent);
+  box-shadow:var(--glow);
+}
+</style>
+
+<script>
+document.getElementById('resumeUpload')?.addEventListener('change', function(e){
+  const file = e.target.files[0];
+  if(file){
+    alert('Resume selected: ' + file.name);
+  }
+});
+</script>
